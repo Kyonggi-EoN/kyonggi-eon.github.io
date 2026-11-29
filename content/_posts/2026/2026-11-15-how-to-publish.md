@@ -48,7 +48,7 @@ summary: 목록 카드에 보일 한두 문장
 
 ## 3. 이미지 넣기
 
-이미지는 글마다 폴더를 만들어 넣고, 본문에서는 `/content/`로 시작하는 주소로 부릅니다. 예를 들어 `content/_posts/2026/2026-11-20-yolo-seminar.md`의 이미지는 `content/images/posts/2026/yolo-seminar/`에 둡니다. 소식은 `content/images/news/_news/YYYY/슬러그/`, 프로젝트는 `content/images/projects/_projects/슬러그/`입니다.
+이미지는 글마다 폴더를 만들어 넣고, 본문에서는 `/content/`로 시작하는 주소로 부릅니다. 예를 들어 `content/_posts/2026/2026-11-20-yolo-seminar.md`의 이미지는 `content/images/posts/2026/yolo-seminar/`에 둡니다. 소식은 `content/images/news/YYYY/슬러그/`, 프로젝트는 `content/images/projects/슬러그/`입니다.
 
 ```markdown
 ![실험 결과](/content/images/posts/2026/yolo-seminar/result.png)

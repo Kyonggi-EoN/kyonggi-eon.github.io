@@ -68,12 +68,11 @@ content/_news/
 - 연도 폴더는 정리용일 뿐입니다. 주소와 날짜는 파일 이름에서 읽기 때문에, 폴더를 잘못 골라도 주소는 바뀌지 않습니다.
 - git은 빈 폴더를 올리지 않아서, 앞으로 쓸 해의 폴더에는 `.gitkeep`이라는 빈 파일을 넣어 둡니다. Jekyll은 점(`.`)으로 시작하는 파일을 읽지 않으므로 사이트에는 나타나지 않습니다. 그해 첫 글을 넣은 뒤에 지워도 되고 남겨 둬도 됩니다.
 - 미리 만들어 둔 마지막 해가 오면 다음 해 폴더를 같은 방법으로 추가합니다.
-- 사진은 글마다 폴더를 따로 둡니다. 폴더는 글 파일 경로에서 `YYYY-MM-DD-`와 확장자를 뗀 것이고, 소식·프로젝트는 컬렉션 폴더 이름(`_news`, `_projects`)이 앞에 붙습니다. eon-editor도 같은 규칙으로 저장합니다(`.eon-editor.json`의 `imagePostFolders`).
+- 사진은 글마다 폴더를 따로 둡니다. 종류별 폴더(`posts`, `news`, `projects`) 아래에, 글 파일 경로에서 `YYYY-MM-DD-`와 확장자를 뗀 이름으로 만듭니다. eon-editor도 같은 규칙으로 저장합니다(`.eon-editor.json`의 `imagePostFolders`).
   - `content/_posts/2026/2026-11-24-ee-exhibition-day1.md` → `content/images/posts/2026/ee-exhibition-day1/01.jpg`
-  - `content/_news/2026/2026-06-17-bowling.md` → `content/images/news/_news/2026/bowling/cover.jpg`
-  - `content/_projects/igzo-tft.md` → `content/images/projects/_projects/igzo-tft/cover.png`
+  - `content/_news/2026/2026-06-17-bowling.md` → `content/images/news/2026/bowling/cover.jpg`
+  - `content/_projects/igzo-tft.md` → `content/images/projects/igzo-tft/cover.png`
 - 폴더가 글을 가리키므로 파일 이름은 폴더 안에서만 구분되면 됩니다(`01.jpg`, `poster.jpg`). eon-editor는 대표 이미지(머리말 `image:`)를 `cover.jpg`로 저장합니다. 긴 변이 2000px보다 큰 사진은 줄여서 넣습니다(eon-editor는 저장할 때 `imageMaxSide`로 자동으로 줄입니다).
-- `_`로 시작하는 폴더는 Jekyll이 원래 건너뛰지만, `content/images` 아래는 `_plugins/content-images.rb`가 사이트에 올립니다.
 
 ### 페이지는 섹션을 쌓아서 만든다
 

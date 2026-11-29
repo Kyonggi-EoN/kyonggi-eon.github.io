@@ -15,7 +15,7 @@ hero:
   #             홈 PC 화면의 사진 칸은 세로로 길어서 가로 사진은 가운데 40%쯤만 보입니다.
   interval: 6
   photos:
-    - src: /content/images/news/_news/2026/ee-exhibition/poster.jpg
+    - src: /content/images/news/2026/ee-exhibition/poster.jpg
       alt: 2026 전자공학부 AI·반도체·시스템 반도체 성과전시회 포스터. 11.24(화)~11.25(수) 12:00~18:00, 경기대학교 제2공학관 1층 로비
       caption: 2026 전자공학부 성과전시회 · 2026.11.24 ~ 11.25
       url: /news/2026/ee-exhibition/
@@ -25,29 +25,29 @@ hero:
       caption: hw_2026 공정 실습 · 경기대학교 6강의동 지하 연구실
       url: /news/2026/process-practice/
       position: 50% 40%
-    - src: /content/images/news/_news/2026/semicon-korea/cover.jpg
+    - src: /content/images/news/2026/semicon-korea/cover.jpg
       alt: SEMICON Korea 2026 전시장 입구 앞에 선 부원들
       caption: SEMICON Korea 2026 견학 · 2026.02.11
       url: /news/2026/semicon-korea/
-    - src: /content/images/news/_news/2026/cherry-blossom-picnic/1.jpg
+    - src: /content/images/news/2026/cherry-blossom-picnic/1.jpg
       alt: 벚나무 아래에 모여 사진을 찍은 부원들
       caption: 벚꽃 피크닉 · 2026.04.08
       url: /news/2026/cherry-blossom-picnic/
-    - src: /content/images/news/_news/2026/process-practice/1.jpg
+    - src: /content/images/news/2026/process-practice/1.jpg
       alt: 노란 조명 아래에서 현미경이 달린 공정 장비를 다루는 부원
       caption: hw_2026 공정 실습 · 2026.08.27
       url: /news/2026/process-practice/
       position: 20% 50%
-    - src: /content/images/news/_news/2026/ai-summit/cover.jpg
+    - src: /content/images/news/2026/ai-summit/cover.jpg
       alt: AI SUMMIT SEOUL & EXPO 2026 행사장 입구에 선 부원들
       caption: AI SUMMIT SEOUL & EXPO 2026 견학 · 2026.08.20
       url: /news/2026/ai-summit/
-    - src: /content/images/news/_news/2026/idea-contest-seminar/2.jpg
+    - src: /content/images/news/2026/idea-contest-seminar/2.jpg
       alt: 반도체 아이디어 공모전 세미나에서 SoW 아이디어를 발표하는 팀
       caption: 2026 교내 반도체 아이디어 공모전 세미나 · 2026.11.04
       url: /news/2026/idea-contest-seminar/
       position: 30% 50%
-    - src: /content/images/news/_news/2026/graduation/2.jpg
+    - src: /content/images/news/2026/graduation/2.jpg
       alt: 졸업 가운을 입은 부원들이 학사모를 던지는 모습
       caption: 학위수여식 · 2026.02.20
       url: /news/2026/graduation/

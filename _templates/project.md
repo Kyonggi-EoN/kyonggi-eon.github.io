@@ -6,7 +6,7 @@ title: 프로젝트 이름
 summary: 카드에 보일 한두 문장 요약
 repo: Kyonggi-EoN/리포-이름          # 선택: GitHub 저장소 (조직/이름)
 # site: https://kyonggi-eon.github.io/리포-이름/   # 선택: 그 리포의 GitHub Pages 주소. 전체 주소로 적어야 로컬 미리보기에서도 열립니다.
-# image: /content/images/projects/_projects/영문-슬러그/cover.png   # 선택: 없으면 리포 이름이 들어간 기본 썸네일
+# image: /content/images/projects/영문-슬러그/cover.png   # 선택: 없으면 리포 이름이 들어간 기본 썸네일
 tags: [태그1, 태그2]
 status: active                        # active | done | archived  (content/_data/labels.yml)
 year: 2026

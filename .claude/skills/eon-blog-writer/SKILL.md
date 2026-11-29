@@ -20,8 +20,8 @@ description: 경기대학교 전자공학과 학술 동아리 EoN 홈페이지(k
 - 블로그 글과 소식은 반드시 날짜 연도(`YYYY/`) 하위 폴더에 저장합니다.
 - 이미지는 그 글의 폴더에 둡니다 (EoN Editor의 `imagePostFolders`와 같은 규칙, `.eon-editor.json`):
   - 블로그 글 `content/_posts/2026/2026-11-20-yolo.md` → `content/images/posts/2026/yolo/`
-  - 소식 `content/_news/2026/2026-11-20-fall-mt.md` → `content/images/news/_news/2026/fall-mt/`
-  - 프로젝트 `content/_projects/igzo-tft.md` → `content/images/projects/_projects/igzo-tft/`
+  - 소식 `content/_news/2026/2026-11-20-fall-mt.md` → `content/images/news/2026/fall-mt/`
+  - 프로젝트 `content/_projects/igzo-tft.md` → `content/images/projects/igzo-tft/`
 
 ## 2. 머리말(YAML Front Matter) 규격
 
