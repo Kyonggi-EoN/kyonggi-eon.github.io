@@ -7,7 +7,6 @@ tags: [성과전시회]
 summary: 11월 24일 낮 12시, 제2공학관 1층 로비에서 전자공학부 성과전시회 첫날 문을 열었습니다.
 image: /content/images/posts/2026-exhibition-day1-01.jpg
 ---
-
 11월 24일(화) 낮 12시에 [2026 전자공학부 AI·반도체·시스템 반도체 성과전시회]({{ '/news/2026/ee-exhibition/' | relative_url }}) 첫날 문을 열었습니다.
 EoN이 처음 기획해 주관한 행사로, 동아리 4곳과 연구실 7곳이 한 해 동안의 연구와 프로젝트를 포스터와 실물로 내놓았습니다.
 전날 설치한 과정은 [성과전시회 준비]({{ '/blog/2026/ee-exhibition-prep/' | relative_url }})에 있습니다.
@@ -18,7 +17,9 @@ EoN 안내 책상에서 방명록을 받고 Welcome 선물을 나눠 드렸습�
 
 ![EoN 안내 책상에 들른 관람객](/content/images/posts/2026-exhibition-day1-02.jpg)
 
-![방명록과 Welcome 선물](/content/images/posts/2026-exhibition-day1-03.jpg)
+<figure style="margin:1.2rem 0;text-align:center;">
+  <img src="/content/images/posts/2026-exhibition-day1-03.jpg" alt="방명록과 Welcome 선물" style="width:100%;max-width:100%;border-radius:8px;display:inline-block;margin:0;" />
+</figure>
 
 ## 점심시간의 로비
 
