@@ -16,6 +16,10 @@ const FEATURES = [
   ["news-filter.js", "initNewsFilter"],
 ];
 
+if (document.querySelector(".prose")) {
+  FEATURES.push(["math.js", "initMath"]);
+}
+
 if (document.querySelector("[data-exhibition-chapters], .poster-detail")) {
   FEATURES.push(["exhibition.js", "initExhibition"]);
 }
