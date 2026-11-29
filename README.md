@@ -31,6 +31,7 @@ Jekyll로 만든 정적 사이트입니다. `main`에 push하면 GitHub Actions�
 │   ├── pages/               독립 페이지 (홈, 소개, 목록 페이지, 404)
 │   └── images/              글·카드에 쓰는 이미지. 글마다 폴더 (posts/, news/, projects/), 그 밖에 home/, members/
 │
+├── _plugins/                빌드할 때 도는 작은 훅 (content/images의 `_` 폴더 올리기, 본문 사진 loading="lazy")
 ├── _layouts/                페이지 틀: default → page / post / project
 ├── _includes/
 │   ├── sections/            페이지에 끼우는 섹션 (hero, projects, news, posts, history …)
