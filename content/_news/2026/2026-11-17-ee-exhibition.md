@@ -2,7 +2,7 @@
 title: 2026 전자공학부 AI·반도체·시스템 반도체 성과전시회
 date: 2026-11-17
 category: event
-image: /content/images/news/2026-exhibition-poster.jpg
+image: /content/images/news/_news/2026/ee-exhibition/poster.jpg
 event:
   when: 11월 24일(화)–25일(수)
   hours: 양일 12:00–18:00
@@ -49,24 +49,24 @@ EoN이 처음 기획해 주관을 맡았고, 반도체부트캠프사업단과 �
 - **연구실**: 차세대반도체디바이스 연구실, ASNL, RV Lab, SIDL, I2_COINS_Lab, CSP, 파동응용연구센터
 
 <p style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(0.75rem,3vw,1.5rem) clamp(1rem,4vw,2rem);margin:var(--space-6) 0">
-  <img src="/content/images/news/2026-exhibition-org-eei.png" alt="EEI" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-road.png" alt="ROAD" style="height:clamp(20px,6vw,34px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-krowd.png" alt="KROWD" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-ngsd.png" alt="차세대반도체디바이스 연구실" style="height:clamp(16px,4.6vw,26px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-asnl.png" alt="ASNL" style="height:clamp(18px,5.3vw,30px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-rvlab.png" alt="RV Lab" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-eei.png" alt="EEI" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-road.png" alt="ROAD" style="height:clamp(20px,6vw,34px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-krowd.png" alt="KROWD" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-ngsd.png" alt="차세대반도체디바이스 연구실" style="height:clamp(16px,4.6vw,26px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-asnl.png" alt="ASNL" style="height:clamp(18px,5.3vw,30px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-rvlab.png" alt="RV Lab" style="height:clamp(24px,7vw,40px);width:auto;margin:0;border:0;border-radius:0">
   <span style="font-family:var(--font-sans);font-size:clamp(0.95rem,4.2vw,1.5rem);font-weight:700;line-height:1;color:#111">SIDL</span>
-  <img src="/content/images/news/2026-exhibition-org-i2coins.png" alt="I2_COINS_Lab" style="height:clamp(19px,5.6vw,32px);width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-org-csp.png" alt="CSP 연구실" style="height:clamp(19px,5.6vw,32px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-i2coins.png" alt="I2_COINS_Lab" style="height:clamp(19px,5.6vw,32px);width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/org-csp.png" alt="CSP 연구실" style="height:clamp(19px,5.6vw,32px);width:auto;margin:0;border:0;border-radius:0">
 </p>
 
 문의는 [kyonggieon@gmail.com](mailto:kyonggieon@gmail.com)으로 보내 주세요.
 
 <p style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--space-6);margin-top:var(--space-7)">
   <img src="/assets/ui/logo_horizontal.svg" alt="EoN" style="height:48px;width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-logo-ee.png" alt="경기대학교 전자공학부" style="height:48px;width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-exhibition-logo-kgu.png" alt="경기대학교" style="height:40px;width:auto;margin:0;border:0;border-radius:0">
-  <img src="/content/images/news/2026-kyonggi-semicon-bootcamp-logo.png" alt="반도체부트캠프사업단" style="height:40px;width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/logo-ee.png" alt="경기대학교 전자공학부" style="height:48px;width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/logo-kgu.png" alt="경기대학교" style="height:40px;width:auto;margin:0;border:0;border-radius:0">
+  <img src="/content/images/news/_news/2026/ee-exhibition/kyonggi-semicon-bootcamp-logo.png" alt="반도체부트캠프사업단" style="height:40px;width:auto;margin:0;border:0;border-radius:0">
 </p>
 
 > 본 연구는 한국산업기술진흥원(KIAT)이 지원하고 경기대학교가 수행하는 「첨단산업 인재양성 부트캠프사업」의 지원을 받아 수행되었음

@@ -4,7 +4,7 @@ title: 2026 전자공학부 성과전시회 온라인 전시
 date: 2026-11-22
 category: event
 description: 스마트폰으로 움직이는 로봇 팔, 색이 바뀌는 발광소자, 무선 신호로 위치를 찾는 기술을 비롯해 경기대학교 전자공학부의 연구와 실험을 소개합니다.
-image: /content/images/news/2026-exhibition-poster.jpg
+image: /content/images/news/_news/2026/ee-exhibition/poster.jpg
 event_url: /news/2026/ee-exhibition/
 demos_url: /news/2026/ee-exhibition-posters/demos/
 hero:

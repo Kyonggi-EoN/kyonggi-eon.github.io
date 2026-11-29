@@ -32,18 +32,18 @@ actions:
 - **장소** · 제2공학관 1층 로비, 부스 사이 통로
 - **볼거리** · 관람객 사이를 네 발로 걸어 다니는 모습
 
-<video src="/content/images/posts/2026-exhibition-demo-go2.mp4" poster="/content/images/posts/2026-exhibition-demo-go2-poster.jpg" controls muted playsinline preload="metadata" aria-label="Unitree Go2가 로비를 걷는 영상(20초, 소리 없음)"></video>
+<video src="/content/images/posts/2026/ee-exhibition-robot-demo/go2.mp4" poster="/content/images/posts/2026/ee-exhibition-robot-demo/go2-poster.jpg" controls muted playsinline preload="metadata" aria-label="Unitree Go2가 로비를 걷는 영상(20초, 소리 없음)"></video>
 
 ### SO-ARM101
 
 - **장소** · 제2공학관 1층 로비, 시연 책상
 - **볼거리** · 블록과 상자를 올려 둔 책상 위에서 팔을 뻗었다가 제자리로 돌아오는 동작
 
-<video src="/content/images/posts/2026-exhibition-demo-arm.mp4" poster="/content/images/posts/2026-exhibition-demo-arm-poster.jpg" controls muted playsinline preload="metadata" aria-label="SO-ARM101이 움직이는 영상(22초, 소리 없음)"></video>
+<video src="/content/images/posts/2026/ee-exhibition-robot-demo/arm.mp4" poster="/content/images/posts/2026/ee-exhibition-robot-demo/arm-poster.jpg" controls muted playsinline preload="metadata" aria-label="SO-ARM101이 움직이는 영상(22초, 소리 없음)"></video>
 
 2일차(11월 25일) 시연도 같은 시간에 이어집니다. 현장 사진과 영상은 정리되는 대로 이 페이지에 더하겠습니다.
 
 {% comment %}
 2일차 기록을 더할 때는 위 '1일차 현장 기록'과 같은 형식으로 '## 2일차 현장 기록'을 붙입니다.
-영상은 1280px·소리 없음·H.264로 줄여 content/images/posts/에 넣습니다.
+영상은 1280px·소리 없음·H.264로 줄여 content/images/posts/2026/ee-exhibition-robot-demo/에 넣습니다.
 {% endcomment %}

@@ -172,7 +172,7 @@ layout: default
       {% for org in page.organizations %}
       {% assign logo = org.logo %}
       {% if org.mark %}
-        {% assign logo = "/content/images/news/2026-exhibition-org-" | append: org.mark | append: ".png" %}
+        {% assign logo = "/content/images/news/_news/2026/ee-exhibition/org-" | append: org.mark | append: ".png" %}
       {% endif %}
       <li class="exhibition__spoke" style="--node-index: {{ forloop.index0 }}">
           <a class="exhibition__node" href="#{{ org.poster }}" title="{{ org.name }}">

@@ -16,7 +16,7 @@ HTML이나 CSS를 몰라도, 알맞은 폴더에 Markdown 파일을 하나 추�
 | 블로그 글 | `content/_posts/2026/` | `2026-11-20-제목.md` |
 | 소식 (공지·행사·수상) | `content/_news/2026/` | `2026-11-20-제목.md` |
 | 프로젝트 카드 | `content/_projects/` | `프로젝트-이름.md` |
-| 이미지 | `content/images/<종류>/` | 자유 |
+| 이미지 | `content/images/<종류>/…/<글>/` (아래 3번) | 자유 |
 | 메뉴·연혁·멤버·활동 분야 | `content/_data/*.yml` | 기존 파일 수정 |
 
 파일 이름의 영문 부분이 주소가 됩니다. 예를 들어 `2026-11-20-yolo-seminar.md`는 `/blog/2026/yolo-seminar/`가 됩니다.
@@ -48,10 +48,10 @@ summary: 목록 카드에 보일 한두 문장
 
 ## 3. 이미지 넣기
 
-이미지는 `content/images/posts/` 같은 폴더에 넣고, 본문에서는 `/content/`로 시작하는 주소로 부릅니다.
+이미지는 글마다 폴더를 만들어 넣고, 본문에서는 `/content/`로 시작하는 주소로 부릅니다. 예를 들어 `content/_posts/2026/2026-11-20-yolo-seminar.md`의 이미지는 `content/images/posts/2026/yolo-seminar/`에 둡니다. 소식은 `content/images/news/_news/YYYY/슬러그/`, 프로젝트는 `content/images/projects/_projects/슬러그/`입니다.
 
 ```markdown
-![실험 결과](/content/images/posts/yolo-result.png)
+![실험 결과](/content/images/posts/2026/yolo-seminar/result.png)
 ```
 
 ## 4. 올리기

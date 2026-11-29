@@ -14,10 +14,14 @@ description: 경기대학교 전자공학과 학술 동아리 EoN 홈페이지(k
 | 블로그 글 | `content/_posts/YYYY/` | `YYYY-MM-DD-영문-슬러그.md` | `/blog/YYYY/영문-슬러그/` |
 | 소식 (공지·행사·수상) | `content/_news/YYYY/` | `YYYY-MM-DD-영문-슬러그.md` | `/news/YYYY/영문-슬러그/` |
 | 프로젝트 카드 | `content/_projects/` | `영문-슬러그.md` | `/projects/영문-슬러그/` |
-| 이미지 | `content/images/<posts\|news\|projects>/` | `YYYY-슬러그-01.png` 권장 | `/content/images/...` |
+| 이미지 | 글마다 폴더 (아래) | `01.png`, 대표 이미지는 `cover.png` | `/content/images/...` |
 
 - 슬러그는 소문자 영문, 숫자, 하이픈(`-`)만 사용합니다.
 - 블로그 글과 소식은 반드시 날짜 연도(`YYYY/`) 하위 폴더에 저장합니다.
+- 이미지는 그 글의 폴더에 둡니다 (EoN Editor의 `imagePostFolders`와 같은 규칙, `.eon-editor.json`):
+  - 블로그 글 `content/_posts/2026/2026-11-20-yolo.md` → `content/images/posts/2026/yolo/`
+  - 소식 `content/_news/2026/2026-11-20-fall-mt.md` → `content/images/news/_news/2026/fall-mt/`
+  - 프로젝트 `content/_projects/igzo-tft.md` → `content/images/projects/_projects/igzo-tft/`
 
 ## 2. 머리말(YAML Front Matter) 규격
 
@@ -26,7 +30,7 @@ description: 경기대학교 전자공학과 학술 동아리 EoN 홈페이지(k
 - **블로그 글 (`_posts`)**:
   - 필수: `title`, `author`, `category`, `tags`, `summary`
   - 허용 `category`: `guide` (가이드), `seminar` (세미나), `study` (스터디), `review` (논문 리뷰), `tech` (기술), `log` (활동 기록)
-  - 선택: `date`, `image` (`/content/images/posts/...`)
+  - 선택: `date`, `image` (`/content/images/posts/YYYY/슬러그/cover.png`)
 - **소식 (`_news`)**:
   - 필수: `title`, `date`, `category`
   - 허용 `category`: `notice` (공지), `event` (행사), `award` (수상), `seminar` (세미나), `recruit` (모집), `visit` (견학), `project` (프로젝트)
@@ -47,7 +51,7 @@ description: 경기대학교 전자공학과 학술 동아리 EoN 홈페이지(k
   - 굵게 `**강조**`, 기울임 `*기울임*`, 밑줄 `<u>밑줄</u>`
   - 형광펜 배경색: `<mark style="background-color: #fef08a;">내용</mark>`
   - 정렬 블록: `<div class="align-center" markdown="1">\n\n내용\n\n</div>` (`align-left`, `align-center`, `align-right`)
-- **이미지**: `![설명이 담긴 대체 텍스트](/content/images/posts/파일명.png)`
+- **이미지**: `![설명이 담긴 대체 텍스트](/content/images/posts/YYYY/슬러그/파일명.png)`
 - **임베드 (유튜브 · 구글 드라이브 · 링크 카드)**:
   - 영상/슬라이드: `<div class="eon-embed"><iframe src="..." title="..." loading="lazy" allowfullscreen></iframe></div>`
   - 문서/PDF: `<div class="eon-embed eon-embed--doc"><iframe src="..." title="..." loading="lazy"></iframe></div>`
