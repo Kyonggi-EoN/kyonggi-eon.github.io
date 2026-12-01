@@ -196,23 +196,12 @@ async function main() {
     await page.waitForURL(url => url.hash === "#poster-index" && url.searchParams.get("q") === "sidl 통신");
     assert.equal(await search.inputValue(), "sidl 통신");
     assert.equal(await index.filter({ visible: true }).count(), 3);
-    await search.fill("sidl fpga");
-    assert.deepEqual(await index.filter({ visible: true }).evaluateAll(links => links.map(link => new URL(link.href).pathname)), [new URL("sidl-fpga/", gallery).pathname]);
 
     await page.goto(gallery + "rvlab-1/");
     await page.locator(".exhibition__chapter-next").tap();
     await page.waitForURL(gallery + "asnl-3/");
     assert.match(await page.getByRole("navigation", { name: "이전·다음 포스터" }).getByRole("link").first().getAttribute("href"), /\/rvlab-1\/$/);
     await page.goto(gallery + "sidl-2/");
-    await page.locator(".exhibition__chapter-next").tap();
-    await page.waitForURL(gallery + "sidl-fpga/");
-    assert.ok(await page.getByRole("heading", { name: "FPGA 개발 보드 설계 보고서" }).isVisible());
-    const reportPreview = page.getByRole("img", { name: "SIDL FPGA Board V1 보고서 첫 페이지" });
-    await reportPreview.scrollIntoViewIfNeeded();
-    await reportPreview.evaluate(image => image.decode());
-    const reportPdf = await page.getByRole("link", { name: /PDF 원본 보기/ }).getAttribute("href");
-    assert.match(reportPdf, /\/reports\/sidl-fpga-board-report\.pdf$/);
-    assert.ok((await page.request.head(new URL(reportPdf, gallery).href)).ok(), reportPdf);
     await page.locator(".exhibition__chapter-next").tap();
     await page.waitForURL(gallery + "#poster-index");
 

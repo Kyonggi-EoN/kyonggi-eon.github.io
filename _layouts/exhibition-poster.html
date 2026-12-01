@@ -58,9 +58,6 @@ layout: default
       <div class="poster-detail__actions">
         <a href="{{ image_url }}">이미지 크게 보기 <span aria-hidden="true">↗</span></a>
         <a href="{{ pdf_url }}">PDF 원본 보기 <span aria-hidden="true">↗</span></a>
-        {% for report in poster.reports %}
-        <a href="{{ poster_dir }}reports/{{ report.file }}.pdf">{{ report.label | escape }} <span aria-hidden="true">↗</span></a>
-        {% endfor %}
       </div>
       {% if poster.papers %}
       <section class="poster-detail__papers" aria-labelledby="poster-papers">
@@ -69,9 +66,6 @@ layout: default
           {% for paper in poster.papers %}
           <li>
             <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.title | escape }} <span aria-hidden="true">↗</span></a>
-            {% if paper.file %}
-            <a href="{{ poster_dir }}papers/{{ paper.file }}.pdf" aria-label="{{ paper.title | escape }} PDF 보기">PDF 보기 <span aria-hidden="true">↗</span></a>
-            {% endif %}
           </li>
           {% endfor %}
         </ul>

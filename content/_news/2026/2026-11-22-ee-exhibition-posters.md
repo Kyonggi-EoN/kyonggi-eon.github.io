@@ -112,9 +112,6 @@ sections:
       - id: krowd-1
         team: KROWD
         file: KROWD_1
-        reports:
-          - file: krowd-2026-results
-            label: 보고서 보기
         title: K-City 실도로를 달린 자작 자율주행차
         summary: KROWD는 자작차로 K-City에서 전역 경로 주행, 신호등 인식, 어린이 보호구역 장애물 회피 과제를 완수했습니다. 대회에서는 특별상인 국토교통과학기술진흥원장상을 받았습니다. 차량은 카메라와 라이다로 차선·신호등·장애물을 인식하고, 라이다 SLAM에 GPS와 IMU를 결합해 위치를 추정합니다.
         look: "카메라로 본 차선과 신호등, 라이다로 만든 지도와 장애물 감지 화면을 한 줄에 놓았습니다. 원본 위쪽의 구성도는 이렇게 얻은 정보가 차량의 제어로 이어지는 과정을 보여 줍니다."
@@ -129,9 +126,6 @@ sections:
       - id: eei-1
         team: EEI
         file: EEI_1
-        reports:
-          - file: eei-musemap-drone-report
-            label: MuseMAP 드론 개발 보고서 보기
         title: MuseMAP · 재난 현장 구조 지원
         summary: MuseMAP은 재난 현장의 구조대원과 지휘부가 정보를 공유하도록 돕는 프로젝트입니다. 드론 영상, 초광대역 무선통신(UWB)으로 추정한 실내 위치, 환경 센서 정보를 관제 화면과 증강현실 표시 장치(AR HUD)에 연결합니다. 팀은 기능별 시제품을 만들어 시험했습니다.
         look: "개념도에는 바깥에서 건물을 살피는 드론과 내부에 들어가는 드론이 따로 나옵니다. 원본에는 두 영상과 구조대원의 위치를 한 화면에서 공유하는 구성도 함께 실려 있습니다."
@@ -178,9 +172,6 @@ sections:
       - id: eon-1
         team: EoN
         file: EoN_1
-        reports:
-          - file: eon-igzo-tft-report
-            label: IGZO TFT 보고서 보기
         title: IGZO 박막 트랜지스터와 포토마스크 설계
         summary: 게이트와 접점을 위쪽에 둔 IGZO 박막 트랜지스터(TFT)와 인버터, 게이트 오정렬 시험 구조, 1 μm급 소자를 KLayout에서 설계했습니다. 25 × 25 mm 포토마스크 한 장에 소자 셀 672개를 배치하고, 설계대로 게이트 위치가 바뀌는지 3D 모델에서 확인했습니다.
         look: "가운데 포토마스크 그림은 소자 유형별로 네 구역으로 나뉩니다. 구역 사이를 가르는 십자 모양을 따라 정렬 표식이 배치돼 있습니다."
@@ -188,11 +179,6 @@ sections:
       - id: eon-2
         team: EoN
         file: EoN_2
-        reports:
-          - file: eon-igzo-tft-report
-            label: IGZO TFT 보고서 보기
-          - file: eon-igzo-hw-report
-            label: 시행착오 보고서 보기
         title: IGZO 박막 트랜지스터 제작 공정
         summary: IGZO 박막 트랜지스터를 만드는 데 쓴 재료와 두께, 노광·증착·식각 과정을 정리했습니다. 시뮬레이션에서는 게이트 전압 5 V, 드레인 전압 1 V에서 게이트를 중앙에 둔 구조의 ON 전류가 14.85 nA로 가장 높았습니다.
         look: "노란 조명 아래에서 포토마스크의 정렬 표식과 유리 위 패턴을 맞춥니다. 원본 하단의 그래프에는 게이트 위치를 달리한 소자에서 측정한 ON 전류가 나옵니다."
@@ -218,7 +204,6 @@ sections:
         papers:
           - title: 'Multifunctional MXene-Based Nanomaterials in Optoelectronics: From Interfacial Engineering to Device'
             doi: 10.3390/mi17080970
-            file: asnl-mxene-optoelectronics
         title: MXene 나노소재를 활용한 광전자 소자
         summary: 전기가 잘 통하는 2차원 소재 MXene을 광전자 소자에 활용한 연구를 정리했습니다. 소재의 표면과 접합부를 조절해 전하 이동을 돕고, 산화와 접합부 결함을 줄이는 방법을 살펴봅니다. 응용 사례로 투명전극, 태양전지, 적외선 광검출기, 유연 발광소자가 나옵니다.
         look: "왼쪽의 적외선 광검출기와 오른쪽의 유연 발광소자를 비교해 보세요. 같은 MXene 계열 소재가 빛을 감지하는 소자와 빛을 내는 소자에 쓰인 사례입니다."
@@ -229,13 +214,10 @@ sections:
         papers:
           - title: Bulk Feedback Field-Effect Transistor
             doi: 10.1109/LED.2025.3588262
-            file: ngsd-bulk-feedback-fet
           - title: 'Dual-Mode Conduction in Silicon Transistors on Bulk Substrates: Feedback and Thyristor Mechanisms'
             doi: 10.1109/TED.2026.3732639
-            file: ngsd-dual-mode-conduction
           - title: Wired 1T-XNOR Logic Gate Using Reconfigurable Silicon Feedback Transistor
             doi: 10.1109/TED.2026.3751618
-            file: ngsd-wired-1t-xnor
         title: 차세대반도체소자 연구실
         summary: NGSD는 기존 CMOS 공정과 호환되는 차세대 메모리 소자를 설계하고 제작합니다. TCAD 시뮬레이션으로 소자 구조와 공정 조건을 살피고, CAD로 제작에 쓸 포토마스크를 설계합니다. 만든 소자는 실제로 측정해 동작 특성을 확인합니다.
         look: "오른쪽에서 색으로 표시한 소자 단면은 TCAD 시뮬레이션 화면입니다. 바로 아래 포토마스크 그림에는 소자 패턴을 배치한 모습이 나옵니다."
@@ -308,15 +290,6 @@ sections:
         summary: 높은 무선 주파수(RF)를 낮은 중간 주파수(IF)로 바꾸는 SOI CMOS 하향변환기를 설계했습니다. RF 입력을 40 GHz로 설정한 시뮬레이션에서 10 × 10 μm 게이트-소스 커패시터를 쓰자 2 GHz IF 출력이 −9.2 dBm에서 −6.13 dBm으로 높아졌습니다.
         look: "오른쪽 위 시뮬레이션 표의 40 GHz 행에서 ‘No cap’과 ‘10 × 10 μm’ 열을 비교해 보세요. 아래 실측 그래프에는 커패시터가 있을 때와 없을 때의 변환 이득이 나와 있습니다."
         crop: "입력 주파수와 커패시터 크기에 따른 2 GHz 출력 전력 시뮬레이션 표"
-      - id: sidl-fpga
-        team: SIDL
-        file: reports/sidl-fpga-board-report
-        title: FPGA 개발 보드 설계 보고서
-        image_alt: SIDL FPGA Board V1 보고서 첫 페이지
-        image_height: 849
-        summary: SIDL은 혼합 신호 회로를 설계하고 시험할 수 있도록 Kintex-7 FPGA와 STM32H745 마이크로컨트롤러를 한 보드에 배치했습니다. 보고서에는 부품 배치, 전원 구성, DisplayPort와 USB 3.0 연결, 전체 회로도가 담겨 있습니다.
-        look: "초록색 보드 윗면 배치도에서 가운데 오른쪽의 FPGA 자리(XC7K160T)와 그 왼쪽의 마이크로컨트롤러 자리(STM32H745)를 찾아보세요. 금색 점은 칩을 보드에 연결하는 접점입니다."
-        crop: "SIDL FPGA 개발 보드 윗면에 칩과 커넥터 위치를 표시한 배치도"
 ---
 
 직접 만든 자율주행차, 전기 신호로 색을 바꾸는 소자, 실내에서 위치를 찾는 무선 기술을 만나 보세요.

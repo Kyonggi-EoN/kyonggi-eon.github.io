@@ -21,3 +21,4 @@ image_alt: IGZO TFT 마스크 전체 레이아웃
 8월에는 경기대학교 6강의동 지하 연구실에서 [공정 실습](/news/2026/process-practice/)을 했습니다.
 
 자세한 설계·시뮬레이션 결과는 [프로젝트 사이트](https://kyonggi-eon.github.io/hw_2026/)에 정리되어 있습니다.
+설계·공정·측정 보고서와 시행착오 보고서는 [블로그 글](/blog/2026/igzo-tft-reports/)에서 볼 수 있습니다.
