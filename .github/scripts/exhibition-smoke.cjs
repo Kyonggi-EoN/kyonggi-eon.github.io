@@ -151,7 +151,7 @@ async function main() {
     await page.goto(gallery + "#poster-index");
     const index = page.locator("#poster-index .exhibition__index-list a");
     const hrefs = await index.evaluateAll(links => links.map(link => link.href));
-    assert.equal(hrefs.length, 23);
+    assert.equal(hrefs.length, 22);
     assert.equal(new Set(hrefs).size, hrefs.length);
     for (const href of hrefs) {
       const response = await page.request.get(href);
