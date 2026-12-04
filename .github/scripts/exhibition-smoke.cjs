@@ -182,7 +182,7 @@ async function main() {
       assert.deepEqual(matches, ["eon-robot-1", "eon-robot-2", "road-1", "eon-promo"], term);
     }
     await search.fill("sidl 통신");
-    assert.equal(await index.filter({ visible: true }).count(), 3);
+    assert.equal(await index.filter({ visible: true }).count(), 2);
     await index.filter({ visible: true }).first().tap();
     await page.waitForURL(url => url.pathname.endsWith("/sidl-1/"));
     assert.match(new URL(page.url()).pathname, /\/sidl-1\/$/);
@@ -195,7 +195,7 @@ async function main() {
     await page.getByRole("link", { name: "전체 포스터", exact: true }).tap();
     await page.waitForURL(url => url.hash === "#poster-index" && url.searchParams.get("q") === "sidl 통신");
     assert.equal(await search.inputValue(), "sidl 통신");
-    assert.equal(await index.filter({ visible: true }).count(), 3);
+    assert.equal(await index.filter({ visible: true }).count(), 2);
 
     await page.goto(gallery + "rvlab-1/");
     await page.locator(".exhibition__chapter-next").tap();
