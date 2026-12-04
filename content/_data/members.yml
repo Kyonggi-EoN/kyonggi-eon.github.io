@@ -14,7 +14,6 @@
   vice_president: 도해민
   members:
     - name: 박모세
-      role: 학술부장
       note: 23학번
     - name: 박찬홍
       note: 23학번
@@ -74,7 +73,6 @@
       note: 24학번
     - name: 김지혁
     - name: 김민규
-      role: 엔터테인먼트 팀장
       note: 24학번
 
 - group: 20기
@@ -108,7 +106,6 @@
     - name: 임대규
       note: 21학번
     - name: 노현수
-      role: 총무
       note: 23학번
     - name: 양민세
       note: 20학번
@@ -132,9 +129,8 @@
       note: 20학번
 
 - group: 19기
+  president: 조영진
   members:
-    - name: 조영진
-      note: 19학번
     - name: 정세영
     - name: 김형준
     - name: 김나윤
@@ -196,6 +192,8 @@
       note: 16학번
 
 - group: 13기
+  president: 류병옥
+  vice_president: 김종도
   members:
     - name: 김종도
       note: 15학번
